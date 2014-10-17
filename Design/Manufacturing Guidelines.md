@@ -5,8 +5,7 @@ This will serve as the concise set of ideals that we will strive to follow. This
 * Layout simulation to verify functionality
 * How to efficiently analyze ground return paths for ground pours
 
-# Board Technical
-
+# PCB Design
 ## Ground
 * Tie unconnected areas together with vias
 * Avoid routing ground traces
@@ -22,7 +21,7 @@ This will serve as the concise set of ideals that we will strive to follow. This
 * Keep high frequency signals away from low frequency signals
 * Keep digital communication traces short and routed with a minimal number of vias
 
-## Caps
+## Capacitors
 * Location of high frequency decoupling caps depends on whether power and ground planes planes are being used and if so the spacing between them
 * Size caps based on board requirements
 * Place bulk caps near power supply
@@ -38,7 +37,7 @@ This will serve as the concise set of ideals that we will strive to follow. This
 * Don’t run sensitive signals underneath the crystal
 * Keep away from heat sources
   * Crystals are very sensitive to changes in temperature (operating frequency can change over a large temperature range)
-* place on same side of board as the microcontroller or chip being used with
+* place on same side of board as the uC or chip being used with
 
 ## IC I/O
 * Unused PIC I/O pins should be configured as outputs and driven to logic low
@@ -55,7 +54,7 @@ This will serve as the concise set of ideals that we will strive to follow. This
   * Thermal resistance of the part and attached heatsink
   * Thermal resistance of conductor(s) attached to the chip (usually we only care about what's connected to the tab of chip when dealing with chips that can dissipate a lot of heat)
 
-# Eagle/Board General
+##  General
 * Leave room for head of bolt on mounting holes
 * Make zip tie holes in the board for wire strain relief when necessary
 * A four layer board can be used to reduce the size of boards dense with signals
@@ -63,28 +62,7 @@ This will serve as the concise set of ideals that we will strive to follow. This
 * Use hot glue when strain relief is necessary and zip ties cannot be used
 * Avoid soldering wires to boards
 
-# CAN
-* Nodes can be at most 1 foot from the bus
-* For a 1 Mbps bus it must be under 40 m in length
-* Using full speed of bus may result in less reliable communication
-* Shield and/or twist wires
-* Use split termination to reduce noise (sets up a simple low pass filter)
-  * Reference VDD/2 if possible with transceiver or resistors
-
-# Harnessing
-* EMI/RFI protection on cam and crank sensor, RS232, CAN bus and wheel speed signals (all high frequency signals will benefit from using a twisted shielded pair)
-  * Twisted wires
-  * Shielded wires
-    * Ground only at one point for each shielded pair
-* Tie together the wire bundles with braided nylon lacing cord
-* Use labels or colored wires for easy troubleshooting
-* Avoid solder joints at all costs
-* Use epoxy on heatshrink junctions and on boots
-* Always perform a tug test on crimped connections
-* The exposed conductor of a properly stripped wire will be tightly bound together in a spiral fashion (loss of conductors in not acceptable and modification of how the conductors are bound together is not acceptable; never twist the conductors after stripping)
-* Create bundles of wires when possible (avoid multiple bundles of wires when the start and destination of wires are roughly the same; only disregard this when modularity of a harness is important)
-
-# Board Construction
+# PCB Manufacturing
 * Torque heatsinks to 15 in lbs.
 * Hand soldering techniques:
   * Ensure tip is free of oxidation before use
@@ -115,3 +93,24 @@ This will serve as the concise set of ideals that we will strive to follow. This
 * Do sensitive chips last and small components first
 * A good solder joint is characterized as smooth and shiny
   * Confirm all SMD solder joints with a magnifying loupe when learning
+
+# CAN
+* Nodes can be at most 1 foot from the bus
+* For a 1 Mbps bus it must be under 40 m in length
+* Using full speed of bus may result in less reliable communication
+* Shield and/or twist wires
+* Use split termination to reduce noise (sets up a simple low pass filter)
+  * Reference VDD/2 if possible with transceiver or resistors
+
+# Harnessing
+* EMI/RFI protection on cam and crank sensor, RS232, CAN bus and wheel speed signals (all high frequency signals will benefit from using a twisted shielded pair)
+  * Twisted wires
+  * Shielded wires
+    * Ground only at one point for each shielded pair
+* Tie together the wire bundles with braided nylon lacing cord
+* Use labels or colored wires for easy troubleshooting
+* Avoid solder joints at all costs
+* Use epoxy on heatshrink junctions and on boots
+* Always perform a tug test on crimped connections
+* The exposed conductor of a properly stripped wire will be tightly bound together in a spiral fashion (loss of conductors in not acceptable and modification of how the conductors are bound together is not acceptable; never twist the conductors after stripping)
+* Create bundles of wires when possible (avoid multiple bundles of wires when the start and destination of wires are roughly the same; only disregard this when modularity of a harness is important)
