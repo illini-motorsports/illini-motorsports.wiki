@@ -5,7 +5,7 @@
   * [[Wiring Harness]]
   * [[Design Guidelines]]
   * [[Telemetry Protocols]]
-  * [[Logging Protocols]]
+  * [[Logging Protocol]]
  
 * [[Code]]
   * [[Git Basics|git-basics]]
