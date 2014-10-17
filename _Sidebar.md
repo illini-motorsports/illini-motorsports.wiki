@@ -1,4 +1,4 @@
-* [[Home]] 
+* [[Illini Motorsports Electronics]] 
 
 * [[General]]
  
