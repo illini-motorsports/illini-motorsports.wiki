@@ -1,4 +1,4 @@
-The following are conventions and standards to use when creating parts for the FSAE part library or when making EAGLE schematics and layouts. It is important to follow these guidelines closely. Note that this list is intentionally concise to avoid wordiness. This means that it will be worthwhile to be well acquainted with the features of EAGLE first before trying to understand the implications of these rule.
+The following are conventions and standards to use when creating parts for the FSAE part library or when making EAGLE schematics and layouts. It is important to follow these guidelines closely. Note that this list is intentionally concise to avoid wordiness. This means that it will be worthwhile to be well acquainted with the features of EAGLE first before trying to understand the implications of these rules.
 
 # Part Creation
 ## Packages
