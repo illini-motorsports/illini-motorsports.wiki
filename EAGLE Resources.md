@@ -13,7 +13,7 @@
 | Element14 | http://www.element14.com/community/community/knode/cad_tools/cadsoft_eagle/eagle_cad_libraries |
 
 # Miscellaneous
-| Source | URL |
+| Description | URL |
 | --- | --- |
 | EAGLE Help | http://web.mit.edu/xavid/arch/i386_rhel4/help/ |
 | Advanced Circuits Standard Specs | http://www.4pcb.com/standard-custom-order-pcbs/ |
