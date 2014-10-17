@@ -4,7 +4,7 @@
   * [[CAN]]
   * [[Wiring Harness]]
   * [[Design Guidelines]]
-  * [[Telemetry Protocols]]
+  * [[Telemetry Protocol]]
   * [[Logging Protocol]]
  
 * #### [[Code]]
