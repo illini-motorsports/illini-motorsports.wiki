@@ -22,6 +22,6 @@ Data/Address Bytes - The body of the message
 
 Message Counter - A counter used to keep track of how many message have been sent
 
-Message Type - A identifier for whether or not we're sending sensor data or addresses that indicate what each byte means
+Message Type - A identifier for whether we're sending sensor data or addresses that indicate what each byte means
 
 CRC32 - Error checking since wireless communication can be unreliable
