@@ -1,5 +1,5 @@
 ### [[Design Guidelines]]
 
-### [[PCB Design Links]]
+### [[EAGLE Resources]]
 
 ### [[EAGLE Standards]]
