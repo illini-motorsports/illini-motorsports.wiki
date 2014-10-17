@@ -2,6 +2,8 @@ Here is an [interactive Git tutorial](https://try.github.io/levels/1/challenges/
 
 You can also skim through [this guide](http://www.vogella.com/tutorials/Git/article.html).
 
+Another [good guide](https://learn.sparkfun.com/tutorials/using-github-to-share-with-sparkfun) by SparkFun.
+
 # Git Basic Workflow
 This is an example of what you should do each time you sit down to work on the code. Committing often is preferable to committing infrequently. A good rule of thumb is to commit each time you finish a "feature" or when you finish one particular task in the code you are working on.
 - `$ git pull origin master` *(Ensures you have the latest copy of the code on your computer.)*
