@@ -19,3 +19,4 @@
 * #### [[Circuit Boards]]
   * [[Design Guidelines]]
   * [[EAGLE Resources]]
+  * [[EAGLE Standards]]
