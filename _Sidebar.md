@@ -1,6 +1,9 @@
 * [[Home]] 
 
 * [[General]]
+  * [[CAN]]
+  * [[Wiring Harness]]
+  * [[Design Guidelines]]
  
 * [[Code]]
   * [[Git Basics|git-basics]]
