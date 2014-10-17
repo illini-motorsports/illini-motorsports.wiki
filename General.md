@@ -4,8 +4,8 @@
 
 ### [[Wiring Harness]]
 
-### [[Design Guidelines]]
+### [[Design & Manufacturing Guidelines]]
 
-### [[Telemetry Protocols]]
+### [[Telemetry Protocol]]
 
 ### [[Logging Protocol]]
