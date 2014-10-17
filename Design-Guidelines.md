@@ -1,24 +1,26 @@
-# Introduction
 This will serve as the concise set of ideals that we will strive to follow. This is not meant to be informative. One must first research each topic covered here before one can expect to get anything meaningful from this list. The purpose of this list is to keep track of only the most important steps in the process of designing and manufacturing.
 
 # To Resolve
 * How to systematically size board caps
-* Simulation to verify functionality of board layout
+* Layout simulation to verify functionality
+* How to efficiently analyze ground return paths for ground pours
 
 # Board Technical
 
 ## Ground
-* Minimally unsplit ground pour on both sides of board
-  * Solid ground plane with power plane would be overkill for our application where the highest frequency signal we are dealing with is 1 Mbps on CAN
 * Tie unconnected areas together with vias
+* Avoid routing ground traces
+  * Solid ground plane with power plane would be overkill for our application where the highest frequency signal we are dealing with is 1 Mbps on CAN
+  * Minimally unsplit ground pour on both sides of board is ideal for simple 2 layer boards
 
 ## Traces
 * Separate analog and digital signals
 * Try to keep all power traces within a single layer
   * Remember vias can only flow so much current
 * Avoid 90 degree corners on traces for better manufacturability
-* Keep power traces as large as possible within reason (50 mils generally)
+* Keep power traces as large as possible within reason (50 mils generally for digital ICs; otherwise allowable voltage drop must be determined to size the trace correctly)
 * Keep high frequency signals away from low frequency signals
+* Keep digital communication traces short and routed with a minimal number of vias
 
 ## Caps
 * Location of high frequency decoupling caps depends on whether power and ground planes planes are being used and if so the spacing between them
@@ -46,24 +48,24 @@ This will serve as the concise set of ideals that we will strive to follow. This
 * When bolting on a heatsink
   * place mica between heatsink and IC
   * use thermal grease on both sides of mica
-* Copper on board can act as a heatsink
 * Larger enclosures can dissipate more heat
 * Keeping ambient temperature in check is critical for correct IC operation
-
-## DRC
-* 8mil between traces and space
-* 12 mil via size
-* 10 mil minimum trace size when possible
-* Use tented vias for best readability of silkscreens
+* When calculating the level of heatsinking necessary we care about...
+  * Maximum power dissipated
+  * Thermal resistance of the part and attached heatsink
+  * Thermal resistance of conductor(s) attached to the chip (usually we only care about what's connected to the tab of chip when dealing with chips that can dissipate a lot of heat)
 
 # Eagle/Board General
-* Use Label only when necessary in the layout
 * Leave room for head of bolt on mounting holes
-* Make zip tie holes in the board for wire strain relief when neccessary
+* Make zip tie holes in the board for wire strain relief when necessary
+* A four layer board can be used to reduce the size of boards dense with signals
+* Use surface mount parts as much as possible to reduce board size
+* Use hot glue when strain relief is necessary and zip ties cannot be used
+* Avoid soldering wires to boards
 
 # CAN
 * Nodes can be at most 1 foot from the bus
-* For 1Mps bus must be under 40m in length
+* For a 1 Mbps bus it must be under 40 m in length
 * Using full speed of bus may result in less reliable communication
 * Shield and/or twist wires
 * Use split termination to reduce noise (sets up a simple low pass filter)
@@ -79,6 +81,8 @@ This will serve as the concise set of ideals that we will strive to follow. This
 * Avoid solder joints at all costs
 * Use epoxy on heatshrink junctions and on boots
 * Always perform a tug test on crimped connections
+* The exposed conductor of a properly stripped wire will be tightly bound together in a spiral fashion (loss of conductors in not acceptable and modification of how the conductors are bound together is not acceptable; never twist the conductors after stripping)
+* Create bundles of wires when possible (avoid multiple bundles of wires when the start and destination of wires are roughly the same; only disregard this when modularity of a harness is important)
 
 # Board Construction
 * Torque heatsinks to 15 in lbs.
