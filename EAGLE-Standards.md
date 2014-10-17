@@ -1,9 +1,9 @@
-The following are conventions and standards to use when creating parts for the FSAE part library or when making EAGLE schematics or layouts. It is important to follow these guidelines closely.
+The following are conventions and standards to use when creating parts for the FSAE part library or when making EAGLE schematics and layouts. It is important to follow these guidelines closely. Note that this list is intentionally concise to avoid wordiness. This means that it will be worthwhile to be well acquainted with the features of EAGLE first before trying to understand the implications of these rule.
 
 # Part Creation
 ## Packages
  * Find the official name of a package type and use this for the name of the package
- * Use 24 mils for text size
+ * Use 24 mil for text size
  * Draw a package using these rules for what goes in each layer:
 
 | Layer | Content |
@@ -20,7 +20,7 @@ When creating a symbol remember that there are a few widely accepted standards f
    * For a part where the pins have no special name (pins of a connector) only display the pad's name
    * For all other parts where the pins have special names (ICs) display the pad's and pin's names
  * Use the default grid size (100 mil) for placing pins to ensure the part can be used in schematics that use the default grid size (100 mil)
- * Use 70 mils for text size
+ * Use 70 mil for text size
  * When naming a symbol...
   * Use the generally accepted symbol name when generic
   * Otherwise when dealing with a specific part use a base/partial part number (This is usually shown next to the part's symbol drawing in its datasheet)
@@ -47,7 +47,7 @@ When creating a symbol remember that there are a few widely accepted standards f
 | Symbols | Draw the symbol |
 
 ## Devices
- * Only turn on values for generic parts (capacitors resistors etc.)
+ * Only turn on values for generic parts (capacitors, resistors, etc.)
  * When naming a device...
   * Use the manufacturer's full part number if the part is not generic for our application
   * Use the symbol name followed by the package name if generic (ex. CAPACITOR-1206)
@@ -69,9 +69,23 @@ When creating a symbol remember that there are a few widely accepted standards f
 | F | Fuse |
 
 # Layout
-
+ * Start with the default grid size (50 mil) and only go smaller when necessary
+  * Divide by two when going down in grid size (50 mil -> 25 mil -> 12.5 mil -> 6.25 mil)
+  * 6.25 mil will probably be smallest necessary grid size for our application
+ * Smash all parts in order to...
+  * Avoid placing labels on vias and on the silkscreen of other parts
+  * Delete all part names
+  * Delete part values when the part is not generic
+ * Put all extra text in tDocu and bDocu
+  * Import the team logo along with our team name (Chevron with Illini Motorsports)
+  * Include the name of the engineer who designed the board
+  * Include the current second semester year (for 2014-2015 academic year use 2015)
+  * Include the revision of the board
+    * start with Rev. 0
+ * Chamfer board dimension corners
 
 # Schematic
+ * Use default grid size (100 mil)
  * Break up the schematic into logical parts (ex. In the PDM one would place the uC in sheet 1 and the MOSFET switches for low side switching in sheet 2)
  * Each sheet must have a list of inputs and a list of outputs from the POV of the current sheet
   * Each signal should be terminated on both sides by a junction
