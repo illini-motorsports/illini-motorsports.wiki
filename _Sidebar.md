@@ -16,5 +16,5 @@
   * [[Building|building]]
   * [[Conventions and Style|conventions-and-style]]
 
-* #### [[EAGLE]]
+* #### [[Circuit Boards]]
   * [[PCB Design Links]]
