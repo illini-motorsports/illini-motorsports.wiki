@@ -1,4 +1,3 @@
-# Git Basics
 Here is an [interactive Git tutorial](https://try.github.io/levels/1/challenges/1).
 
 You can also skim through [this guide](http://www.vogella.com/tutorials/Git/article.html).
