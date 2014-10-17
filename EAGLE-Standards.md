@@ -1,10 +1,11 @@
 The following are conventions and standards to use when creating parts for the FSAE part library or when making EAGLE schematics or layouts. It is important to follow these guidelines closely.
 
 # Part Creation
+## Packages
+ * Find the official name of a package type and use this for the name of the package
+ * Use 24 mils for text size
+ * Draw a package using these rules for what goes in each layer:
 
-## Layers
-
-### Packages
 | Layer | Content |
 | --- | --- |
 | tNames | text (>NAME) |
@@ -12,15 +13,45 @@ The following are conventions and standards to use when creating parts for the F
 | tPlace | The part outline and/or pictorial representation of the part (What must be printed) |
 | tDocu | All auxiliary/extra drawings (ex. pins) |
 
-### Symbols
+## Symbols
+When creating a symbol remember that there are a few widely accepted standards for electrical symbols (resistors, capacitors etc.). We don't read any of these standards, but what this means is usually libraries that come with EAGLE or are supplied by other people (element 14 and SparkFun) tend to conform to these standards already. So it is usually a good idea to look at these provided libraries first to get a good idea for what the generally accepted electrical symbol is for a given part.
+
+ * When configuring visibility of labels on pins...
+   * For a part where the pins have no special name (pins of a connector) only display the pad's name
+   * For all other parts where the pins have special names (ICs) display the pad's and pin's names
+ * Use the default grid size (100 mil) for placing pins to ensure the part can be used in schematics that use the default grid size (100 mil)
+ * Use 70 mils for text size
+ * When naming a symbol...
+  * Use the generally accepted symbol name when generic
+  * Otherwise when dealing with a specific part use a base/partial part number (This is usually shown next to the part's symbol drawing in its datasheet)
+ * Give appropriate pin types to each pin in the symbol (when generic use pas):
+
+| Pine Type | Meaning (for ERC) |
+| --- | --- |
+| nc | not connected |
+| pas | passive (for resistors, capacitors etc.) |
+| hiz | high impedance output (e.g. 3-state) |
+| in | input |
+| out | output (totem-pole) |
+| io | in/output (bidirectional) |
+| pwr | power input pin (Vcc, Gnd, Vss, Vdd, etc.) |
+| sup | general supply pin (e.g. for ground symbol) |
+| oc | open collector or open drain |
+
+ * Draw a symbol using these rules for what goes in each layer:
+
 | Layer | Content |
 | --- | --- |
 | Names | text (>NAME) |
 | Values | text (>VALUE) |
 | Symbols | Draw the symbol |
 
-## Prefixes
-When naming a part you're creating, be sure to give it a prefix as defined by the table below.
+## Devices
+ * Only turn on values for generic parts (capacitors resistors etc.)
+ * When naming a device...
+  * Use the manufacturer's full part number if the part is not generic for our application
+  * Use the symbol name followed by the package name if generic (ex. CAPACITOR-1206)
+ * When creating a device, be sure to specify a prefix as defined by the table below:
 
 | Prefix | Part Type |
 | --- | --- |
@@ -36,3 +67,21 @@ When naming a part you're creating, be sure to give it a prefix as defined by th
 | Q | Transistor |
 | K | Relay |
 | F | Fuse |
+
+# Layout
+
+
+# Schematic
+ * Break up the schematic into logical parts (ex. In the PDM one would place the uC in sheet 1 and the MOSFET switches for low side switching in sheet 2)
+ * Each sheet must have a list of inputs and a list of outputs from the POV of the current sheet
+  * Each signal should be terminated on both sides by a junction
+  * Each signal must be labeled with its name
+ * Use a Letter size frame in each sheet of the schematic
+  * Give all frames a meaningful title
+ * Use 150 mil text size for circuit section titles and frame titles
+ * In addition to any specific sections like a section for the uC and it supporting components, generally it makes sense to divide a circuit up into these sections:
+  * LED Indicators
+  * Decoupling Capacitors
+  * Wire Connection Points
+  * Test Points
+ * Place all decoupling caps in a section separate from their ICs
