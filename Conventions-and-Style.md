@@ -22,4 +22,74 @@ All functions in the source files must be preceded by this header:
  * Side Effects: (i.e. what variables are written to and what memory is modified)
  */
 ```
-Lastly when editing files please enable the editor to convert tabs to spaces and use a tab spacing of 4.
+Use this at the beginning of all source files:
+```
+/*
+ * Meaningful Title
+ *
+ * File Name:    xxx.c
+ * Processor:    PIC18F46K80
+ * Compiler:     Microchip C18
+ * Version:      x.xx
+ * Author:       First name Last Name
+ * Created:      Academic year
+ */
+```
+Use this at the beginning of all header files:
+```
+/*
+ * Meaningful Title
+ *
+ * File Name:   xxx.h
+ * Processor:   PIC18F46K80
+ * Compiler:    Microchip C18
+ * Author:      First name Last Name
+ * Created:     Academic year
+ */
+```
+Use the following section titles for organizing code outside the main function:
+```
+/*
+ * PIC18F46K80 Configuration Bits
+ */
+
+/*
+ * Global Variables
+ */
+
+/*
+ * Interrupts
+ */
+```
+Use the following section titles for organizing code inside the main function:
+```
+/*
+ * Variable Declarations
+ */
+
+/*
+ * Variable Initialization
+ */
+
+/*
+ * Peripheral Initialization
+ */
+```
+Use the following section titles for organizing code in the main file header:
+```
+/*
+ * Code Control
+ */
+
+/*
+ * Magic Numbers
+ */
+
+/*
+ * Pin Definitions
+ */
+
+/*
+ * Typedefs
+ */
+```
