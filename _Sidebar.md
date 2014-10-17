@@ -1,13 +1,13 @@
-* [[Home]] 
+* #### [[Home]]
 
-* [[General]]
+* #### [[General]]
   * [[CAN]]
   * [[Wiring Harness]]
   * [[Design Guidelines]]
   * [[Telemetry Protocols]]
   * [[Logging Protocol]]
  
-* [[Code]]
+* #### [[Code]]
   * [[Git Basics|git-basics]]
     * [[Git Basic Workflow|git-basics#git-basic-workflow]]
     * [[Common Problems|git-basics#common-problems]]
@@ -16,4 +16,5 @@
   * [[Building|building]]
   * [[Conventions and Style|conventions-and-style]]
 
-* [[EAGLE]]
+* #### [[EAGLE]]
+  * [[Part Libraries]]
