@@ -1,10 +1,15 @@
-SD output data format:
-
-Data is recorded roughly in form that it is sent out on and received from on the CAN bus.
-
+uSD logging protocol:
 ```
-The first two bytes correspond to the msg. ID
-The following bytes (0 - 8 bytes depending on DLC) contain the data bytes
-The last four bytes hold the timestamp whose format is described in the electronics google doc
-The google doc also contains info about what sensors are in what type of msg (denoted by the msg ID) including scalers to make sense of everything
+Message ID:
+0xXX 0xXX
+Data (0 - 8 bytes depending on DLC):
+0xXX 0xXX 0xXX 0xXX 0xXX 0xXX 0xXX 0xXX
+Timestamp:
+0xXX 0xXX 0xXX 0xXX
 ```
+
+Message ID - CAN message ID
+
+Data - Data directly from the CAN bus (Byte 0 is written first)
+
+Timestamp - This contains a seconds count and the timer0 register value when the message arrived (Byte order: timer0 LSB, timer0 MSB, seconds LSB, seconds MSB)
