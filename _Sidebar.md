@@ -3,7 +3,7 @@
 * #### [[General]]
   * [[CAN]]
   * [[Wiring Harness]]
-  * [[Design/Manufacturing Guidelines]]
+  * [[Design & Manufacturing Guidelines]]
   * [[Telemetry Protocol]]
   * [[Logging Protocol]]
  
