@@ -18,4 +18,4 @@
 
 * #### [[Circuit Boards]]
   * [[Design Guidelines]]
-  * [[PCB Design Links]]
+  * [[EAGLE Resources]]
