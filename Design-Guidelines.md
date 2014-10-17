@@ -20,11 +20,6 @@ This will serve as the concise set of ideals that we will strive to follow. This
 * Keep power traces as large as possible within reason (50 mils generally)
 * Keep high frequency signals away from low frequency signals
 
-## Pours
-* 12 mil separation
-* Don’t use thermals
-* Allow orphans
-
 ## Caps
 * Location of high frequency decoupling caps depends on whether power and ground planes planes are being used and if so the spacing between them
 * Size caps based on board requirements
