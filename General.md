@@ -7,3 +7,5 @@
 ### [[Design Guidelines]]
 
 ### [[Telemetry Protocols]]
+
+### [[Logging Protocol]]
