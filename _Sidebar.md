@@ -3,7 +3,7 @@
 * #### [[General]]
   * [[CAN]]
   * [[Wiring Harness]]
-  * [[Design Guidelines]]
+  * [[Design/Manufacturing Guidelines]]
   * [[Telemetry Protocol]]
   * [[Logging Protocol]]
  
@@ -17,6 +17,5 @@
   * [[Conventions and Style|conventions-and-style]]
 
 * #### [[Circuit Boards]]
-  * [[Design Guidelines]]
   * [[EAGLE Resources]]
   * [[EAGLE Standards]]
