@@ -1,6 +1,6 @@
 `TODO`
 
-### [[All about CAN]]
+### [[CAN]]
 
 ### [[Wiring Harness]]
 
