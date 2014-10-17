@@ -17,4 +17,4 @@
   * [[Conventions and Style|conventions-and-style]]
 
 * #### [[EAGLE]]
-  * [[PCB Links]]
+  * [[PCB Design Links]]
