@@ -15,8 +15,13 @@ CRC32:
 ```
 
 Header - A hardcoded set of bytes that signify the beginning of a message
+
 Number of Data/Address Bytes - The number of bytes to follow that makes up the body of the message
+
 Data/Address Bytes - The body of the message
+
 Message Counter - A counter used to keep track of how many message have been sent
+
 Message Type - A identifier for whether or not we're sending sensor data or addresses that indicate what each byte means
+
 CRC32 - Error checking since wireless communication can be unreliable
