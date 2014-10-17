@@ -17,4 +17,5 @@
   * [[Conventions and Style|conventions-and-style]]
 
 * #### [[Circuit Boards]]
+  * [[Design Guidelines]]
   * [[PCB Design Links]]
