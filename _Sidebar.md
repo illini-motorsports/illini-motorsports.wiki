@@ -1,8 +1,7 @@
 * #### [[Home]]
 
 * #### [[General]]
-  * [[CAN]]
-  * [[Wiring Harness]]
+  * [[Harnessing Resources]]
   * [[Design & Manufacturing Guidelines]]
   * [[Telemetry Protocol]]
   * [[Logging Protocol]]
