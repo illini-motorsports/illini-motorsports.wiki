@@ -83,6 +83,11 @@ When creating a symbol remember that there are a few widely accepted standards f
   * Include the revision of the board
     * start with Rev. 0
  * Chamfer board dimension corners
+ * For polygons...
+  * Use 12 mil separation
+  * Don’t use thermals
+  * Allow orphans
+ * Use 15 mil drill size for signal vias
 
 # Schematic
  * Use default grid size (100 mil)
@@ -90,7 +95,7 @@ When creating a symbol remember that there are a few widely accepted standards f
  * Each sheet must have a list of inputs and a list of outputs from the POV of the current sheet
   * Each signal should be terminated on both sides by a junction
   * Each signal must be labeled with its name
- * Use a Letter size frame in each sheet of the schematic
+ * Use a letter size frame in each sheet of the schematic
   * Give all frames a meaningful title
  * Use 150 mil text size for circuit section titles and frame titles
  * In addition to any specific sections like a section for the uC and it supporting components, generally it makes sense to divide a circuit up into these sections:
