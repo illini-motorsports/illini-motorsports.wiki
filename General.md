@@ -1,6 +1,6 @@
 ### [[CAN]]
 
-### [[Wiring Harness]]
+### [[Harnessing Resources]]
 
 ### [[Design & Manufacturing Guidelines]]
 
