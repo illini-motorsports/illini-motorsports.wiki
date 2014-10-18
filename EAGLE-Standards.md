@@ -10,7 +10,7 @@ The following are conventions and standards to use when creating parts for the F
 | --- | --- |
 | tNames | text (>NAME) |
 | tValues |text (>VALUE) |
-| tPlace | The part outline and/or pictorial representation of the part (What must be printed) |
+| tPlace | The part outline and/or pictorial representation of the part (what must be printed) |
 | tDocu | All auxiliary/extra drawings (ex. pins) |
 
 ## Symbols
@@ -23,7 +23,7 @@ When creating a symbol remember that there are a few widely accepted standards f
  * Use 70 mil for text size
  * When naming a symbol...
   * Use the generally accepted symbol name when generic
-  * Otherwise when dealing with a specific part use a base/partial part number (This is usually shown next to the part's symbol drawing in its datasheet)
+  * Otherwise when dealing with a specific part use a base/partial part number (this is usually shown next to the part's symbol drawing in its datasheet)
  * Give appropriate pin types to each pin in the symbol (when generic use pas):
 
 | Pine Type | Meaning (for ERC) |
@@ -77,7 +77,7 @@ When creating a symbol remember that there are a few widely accepted standards f
   * Delete all part names
   * Delete part values when the part is not generic
  * Put all extra text in tDocu and bDocu
-  * Import the team logo along with our team name (Chevron with Illini Motorsports)
+  * Import the team logo along with our team name (chevron with "Illini Motorsports")
   * Include the name of the engineer who designed the board
   * Include the current second semester year (for 2014-2015 academic year use 2015)
   * Include the revision of the board
@@ -88,6 +88,7 @@ When creating a symbol remember that there are a few widely accepted standards f
   * Don’t use thermals
   * Allow orphans
  * Use 15 mil drill size for signal vias
+ * Use round vias
 
 # Schematic
  * Use default grid size (100 mil)
