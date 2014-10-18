@@ -1,6 +1,7 @@
 * #### [[Home]]
 
 * #### [[General]]
+  * [[CAN]]
   * [[Harnessing Resources]]
   * [[Design & Manufacturing Guidelines]]
   * [[Telemetry Protocol]]
