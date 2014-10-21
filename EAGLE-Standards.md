@@ -39,6 +39,7 @@ When creating a symbol remember that there are a few widely accepted standards f
 | oc | open collector or open drain |
 
  * Draw a symbol using these rules for what goes in each layer:
+
 NOTE: only include >VALUE when the symbol is generic (i.e. not a voltage regulator)
 
 | Layer | Content |
