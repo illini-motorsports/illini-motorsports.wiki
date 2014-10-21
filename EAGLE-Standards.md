@@ -39,6 +39,7 @@ When creating a symbol remember that there are a few widely accepted standards f
 | oc | open collector or open drain |
 
  * Draw a symbol using these rules for what goes in each layer:
+NOTE: only include >VALUE when the symbol is generic (i.e. not a voltage regulator)
 
 | Layer | Content |
 | --- | --- |
@@ -103,5 +104,7 @@ When creating a symbol remember that there are a few widely accepted standards f
   * LED Indicators
   * Decoupling Capacitors
   * Wire Connection Points
+  * Connectors
   * Test Points
  * Place all decoupling caps in a section separate from their ICs
+ * For non-generic parts with generic symbols that require a value leave the value blank
