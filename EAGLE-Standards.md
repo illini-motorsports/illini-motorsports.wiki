@@ -3,6 +3,8 @@ The following are conventions and standards to use when creating parts for the F
 # Part Creation
 ## Packages
  * Find the official name of a package type and use this for the name of the package
+ * When no package drawing is given...
+   * For through hole pads use a drill size 9 mil greater than the nominal diameter of the leads
  * Use 24 mil for text size
  * Draw a package using these rules for what goes in each layer:
 
