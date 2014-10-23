@@ -88,9 +88,8 @@ NOTE: only include >VALUE when the symbol is generic (i.e. not a voltage regulat
     * start with Rev. 0
  * Chamfer board dimension corners
  * For polygons...
-  * Use 12 mil separation
   * Don’t use thermals
-  * Allow orphans
+  * Don't allow orphans
  * Use 15 mil drill size for signal vias
  * Use round vias
 
