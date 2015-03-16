@@ -103,14 +103,60 @@ This will serve as the concise set of ideals that we will strive to follow. This
   * Reference VDD/2 if possible with transceiver or resistors
 
 # Harnessing
-* EMI/RFI protection on cam and crank sensor, RS232, CAN bus and wheel speed signals (all high frequency signals will benefit from using a twisted shielded pair)
-  * Twisted wires
-  * Shielded wires
-    * Ground only at one point for each shielded pair
-* Tie together the wire bundles with braided nylon lacing cord
-* Use labels or colored wires for easy troubleshooting
-* Avoid solder joints at all costs
-* Use epoxy on heatshrink junctions and on boots
-* Always perform a tug test on crimped connections
-* The exposed conductor of a properly stripped wire will be tightly bound together in a spiral fashion (loss of conductors in not acceptable and modification of how the conductors are bound together is not acceptable; never twist the conductors after stripping)
-* Create bundles of wires when possible (avoid multiple bundles of wires when the start and destination of wires are roughly the same; only disregard this when modularity of a harness is important)
+## General Rules
+* Use EMI/RFI protection on cam and crank sensors, RS232, CAN, and wheel speed signals (all high frequency signals)
+  * Twisted pair if possible
+  * Braided shielding grounded at a single point
+* Tie together the wire bundles with braided nylon lacing cord (thread also works)
+* Colored wires can make assembly simpler (usually not used for troubleshooting)
+* Avoid solder joints and use crimp splices instead
+* Use epoxy on heatshrink junctions and on boot to connector junctions
+* Perform tug test on crimped connections
+* The exposed conductor of a properly stripped wire will be tightly bound together in a spiral fashion
+* Avoid twisting wires after stripping
+* Create bundles of wires in heatshrink when possible and feasible (however don't bundle the power harness with the ECU harness)
+* Follow chassis tubes
+* Don't make a wire do a 180 degree turn (use splices to accomplish this)
+
+## ECU Harness Steps
+
+This harness takes special attention because of the multitude of wires that makes organization imperative. Despite this being specifically for the ECU harness it’s possible to follow this guideline for other harnesses (in those cases it might allowable to skip steps).
+
+1) Create paper design
+* Create pin-out schematic
+* Create bundle diagram with AWG numbers
+* Create junction diagram
+
+2) Cut wires and create junctions
+* Reference CAD model and last year’s car for wire paths
+* Prioritize junction locations; this leaves excess on both sides of the harness
+
+3) Bundle wires
+* Group together connector A and connector B wires separately
+* Don’t fix the location of any wires
+
+4) First mock-up
+* Place junctions in exact locations
+* Force wires to follow chassis tubes
+* Place ECU in exact mounting location
+* Pull wires tight
+* Trim all spliced wires to exact length on ECU side
+* Add heatshrink to everywhere that won’t be able to get heatshrink after terminals are added
+
+5) Crimp ECU terminals
+* Crimp all wires on ECU side
+* Pin the ECU connectors with the wires in the correct locations
+* Directly reference ECU datasheet for pin-outs
+* Place contact plugs in empty pin holes
+
+6) Second mock-up
+* Place junctions in exact locations
+* Place ECU in exact mounting location
+* Force wires to follow chassis tubes
+* Pull wires tight
+* Trim signal wires to exact length on sensor side
+* Place heatshrink everywhere now and add boots
+
+7) Crimp sensors terminals
+* Place seal first then crimp contact
+* Directly reference sensor datasheets for pin-outs
