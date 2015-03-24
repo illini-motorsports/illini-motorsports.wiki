@@ -15,9 +15,6 @@ If you're on Windows and slightly less awesome, but more awesome than average, y
 ## [Git GUI - Mac](https://mac.github.com/)
 If you are on Mac and not awesome, you can use Github's Mac app. It should be very easy to use, but I've never actually used it.
 
-## [Git Plugin for MPLABX](https://code.google.com/p/nbgit/downloads/list?q=0.4)
-This will interface directly with MPLAB X. Should also be very easy to use.
-
 ## [Git GUI - Windows](https://windows.github.com/)
 If you are on Windows and in the least awesome of all the aforementioned groups, you can use Github's Windows app. Again, it should be easy to use but I've never used it so I can't say one way or the other.
 
