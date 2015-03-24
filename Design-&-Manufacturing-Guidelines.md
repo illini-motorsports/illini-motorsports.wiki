@@ -9,7 +9,7 @@ This will serve as the concise set of ideals that we will strive to follow. This
 ## Ground
 * Tie unconnected areas together with vias
 * Avoid routing ground traces
-  * Solid ground plane with power plane would be overkill for our application where the highest frequency signal we are dealing with is 1 Mbps on CAN
+  * Solid ground plane with power plane would be overkill for our application where the highest frequency signal we are dealing with is on the order of megahertz
   * Minimally unsplit ground pour on both sides of board is ideal for simple 2 layer boards
 
 ## Traces
@@ -34,7 +34,7 @@ This will serve as the concise set of ideals that we will strive to follow. This
 * Confirm correct load caps
   * Must use variable cap when fine tuning a timer oscillator
   * C1 = C2 = (Cl - Cstray) * 2
-* Don’t run sensitive signals underneath the crystal
+* Don’t run powerful digital signals underneath the crystal (the crystal produces a very weak signal on the order of hundreds of millivolts)
 * Keep away from heat sources
   * Crystals are very sensitive to changes in temperature (operating frequency can change over a large temperature range)
 * place on same side of board as the uC or chip being used with
@@ -49,17 +49,16 @@ This will serve as the concise set of ideals that we will strive to follow. This
   * use thermal grease on both sides of mica
 * Larger enclosures can dissipate more heat
 * Keeping ambient temperature in check is critical for correct IC operation
-* When calculating the level of heatsinking necessary we care about...
-  * Maximum power dissipated
-  * Thermal resistance of the part and attached heatsink
-  * Thermal resistance of conductor(s) attached to the chip (usually we only care about what's connected to the tab of chip when dealing with chips that can dissipate a lot of heat)
+* When calculating the level of heatsinking necessary we care about:
+  * Maximum power to be dissipated
+  * Thermal resistance (usually we only care about what's connected to the tab of chip when dealing with chips that can dissipate a lot of heat like a DDPAK)
 
 ##  General
 * Leave room for head of bolt on mounting holes
 * Make zip tie holes in the board for wire strain relief when necessary
 * A four layer board can be used to reduce the size of boards dense with signals
 * Use surface mount parts as much as possible to reduce board size
-* Use hot glue when strain relief is necessary and zip ties cannot be used
+* Use hot glue (or a potting specific epoxy) when strain relief is necessary and zip ties cannot be used
 * Avoid soldering wires to boards
 
 # PCB Manufacturing
@@ -68,7 +67,7 @@ This will serve as the concise set of ideals that we will strive to follow. This
   * Ensure tip is free of oxidation before use
     * Tin tip to make shiny
     * Clean by wiping over wet sponge (distilled water)
-    * Always leave the tip tinned when done soldering after turning off the iron (this the best way to prolong the life of the tip)
+    * Always leave the tip tinned when done soldering after turning off the iron (this is the best way to prolong the life of the tip)
   * Through hole soldering process (only 2 seconds of heating is preferred):
     * Use lowest temperature possible
     * First, heat both metals
@@ -79,11 +78,10 @@ This will serve as the concise set of ideals that we will strive to follow. This
     * Use lowest temperature possible
     * Place flux on pads and add as necessary during soldering
     * Place small amount of solder on the pad(s)
-      * The amount depends on specific package
       * Sometimes it's best to do a single pin at first to place the component and then one can finish it by dragging solder across the rest of the pins
-    * Always use extra flux when melting solder on the iron first (flux is in normal solder but as soon as the solder beings to melt the flux is used up and we want the flux to be used when we make a pad to lead connection)
+    * Always use extra flux when flowing solder on the iron first (flux is in solder, but as soon as the solder begins to flow the flux is used, and it's most important for the flux to be in use on the solder joint)
   * Use 600 series tip
-  * Use alcohol for cleaning the board when done soldering
+  * Use isopropyl alcohol for cleaning the board when done soldering (the sooner the better for cleaning; it's far easier to clean immediately after soldering or even along the way for a big board)
   * Core specs
     * Use RMA flux
     * .031” good general purpose size
@@ -98,7 +96,6 @@ This will serve as the concise set of ideals that we will strive to follow. This
 * Nodes can be at most 1 foot from the bus
 * For a 1 Mbps bus it must be under 40 m in length
 * Using full speed of bus may result in less reliable communication
-* Shield and/or twist wires
 * Use split termination to reduce noise (sets up a simple low pass filter)
   * Reference VDD/2 if possible with transceiver or resistors
 
