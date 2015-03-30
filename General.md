@@ -1,4 +1,4 @@
-### [[CAN]]
+### [[Configuring Motec]]
 
 ### [[Harnessing Resources]]
 
