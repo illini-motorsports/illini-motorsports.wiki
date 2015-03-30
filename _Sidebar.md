@@ -6,6 +6,7 @@
   * [[Design & Manufacturing Guidelines]]
   * [[Telemetry Protocol]]
   * [[Logging Protocol]]
+  * [[Motec ADL Protocol]]
  
 * #### [[Code]]
   * [[Git Basics|git-basics]]
