@@ -1,7 +1,7 @@
 * #### [[Home]]
 
 * #### [[General]]
-  * [[CAN]]
+  * [[Configuring Motec]]
   * [[Harnessing Resources]]
   * [[Design & Manufacturing Guidelines]]
   * [[Telemetry Protocol]]
