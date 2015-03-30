@@ -7,3 +7,5 @@
 ### [[Telemetry Protocol]]
 
 ### [[Logging Protocol]]
+
+### [[Motec ADL Protocol]]
