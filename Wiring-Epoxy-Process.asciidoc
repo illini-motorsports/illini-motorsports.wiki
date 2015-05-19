@@ -1,0 +1,19 @@
+Wiring epoxy process
+
+This short guide will help you and your wonderful teammates in the process of using epoxy to seal junctions in the wiring harness.  The main purpose of this is to keep the heat shrink from sliding down and exposing wires.  It also acts as a sealant and keeps dirt and water out.  Listed below are the materials needed.
+
+•	Epoxy (ResinTech RT125)
+•	Epoxy applicator gun
+•	Popsicle sticks (or anything small to apply the glue to the wires)
+•	Sand Paper (around 200 grit)
+•	Isopropyl alcohol
+•	Disposable gloves 
+•	Disposable Mixing cup
+•	An open area free of dust and high people traffic
+
+After gathering materials and heat shrinking all of the wires, you are ready to start the process.  First you want to sand the area that the glue will be applied.  This is so the glue has a better surface to stick to.  Do not over sand the rubber heat shrink.  A good idea when to stop is when the area does not look glossy.  After sanding the area you will want to clean the area with the Isopropyl alcohol.  After the surface is clean and dull looking make sure it is dry.  Now we are ready to use the epoxy.  Make sure that the expiration date is still valid because expired resin will not work.  Attach the epoxy to the gun and pour about one click from the gun into your mixing cup.  Use the popsicle sticks to mix the resin until the color is all the same.  Then apply the resin to the area with the popsicle sticks.  You can also use your finger if you are wearing gloves.  Make sure to apply resin in between the two wires so that it is completely sealed.  You do not want to over apply the resin to the area.  Ideally you will want to apply 1mm of thickness at the area.  Just enough so that it can clearly be seen that the whole area has been sealed.  Once done check to make sure that the area is completely sealed.  NOTE: when putting the cap back on the epoxy tube, make sure the cap is put on correctly where the small amount of glue on the cap lines up correctly with the same color glue.
+
+After the areas have been sealed you want to use your clamps to hold the wires in place so that the glue can dry at your desired angle.  Let the epoxy dry in an area where dust and dirt cannot get in and where there is not too much people traffic so no one accidentally hits the wires.  It takes 90 minutes for it to dry, but should not be handled for 24 hours after the process.  The glue totally cures after 7 days.  After the seal cures you should be good to go! The resin data sheet is listed below.  Race on!
+
+http://www.resintech.co.uk/downloads/tds/RT125.pdf 
+
