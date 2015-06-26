@@ -11,19 +11,23 @@ It is important to clean the files clean and orderly. In order to do this, we wi
 ## Tabs
 
 ### Spaces for Tabs
-Tab characters are bad, because they show up as different widths in different editors and viewers. Almost all editors (including MPLAB) have settings to insert tabs with spaces.
+Tab characters are bad, because they show up as different widths in different editors and viewers. Almost all editors (including MPLAB) have settings to insert tabs with spaces. The following command will convert all tabs to spaces in files tracked by git:
+
+```
+$ cd some-git-repo
+git ls-files | xargs -n 1 bash -c 'expand -t 4 "$0" > /tmp/e && mv /tmp/e "$0"'
+```
 
 ### Tab width
 Always use `4` spaces as a tab.
 
 ## Line endings
-Due to some really stupid design choices, windows uses `CR LF` (carriage return line feed) as the newline characters. Unix, and everything else, uses `LF` only. We always want our files to use unix line endings. The following shell command can be used to convert all files in your current directory from windows line endings to unix line endings:
+Due to some really stupid design choices, windows uses `CR LF` (carriage return line feed) as the newline characters. Unix, and everything else, uses `LF` only. We always want our files to use unix line endings. The following shell command can be used to convert all files in your current git repo from windows line endings to unix line endings:
 
 ```
-$ find . -path ./.git -prune -o -type f -print0 | xargs -0 -n 1 dos2unix
+$ cd some-git-repo
+$ git ls-files | xargs -n 1 dos2unix
 ```
-
-The command assumes you are running in a git repository and ignores `.git`
 
 ## Trailing whitespace
 Trailing whitespace is just the worst. Keeping trailing whitespace out of the git history is necessary. You can use the pre-commit git hook to prevent you from commiting trailing whitespace. To enable:
