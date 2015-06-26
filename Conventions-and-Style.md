@@ -10,12 +10,10 @@ Overall use your best judgment and be consistent with your code. Usually what is
 
 All functions in the source files must be preceded by this header:
 ```
-/*
- * int function(int param0, int param1)
- *
- * Description: This is the description of the function. Please make this full sentences with correct punctuation.
- *              The explanations for the "Input(s)" and "Return Value(s)" can be treated like a bulleted list.
- *              However, please write full sentences for the side effects part if there are any.
+/**
+ * This is the description of the function. Please make this full sentences with correct punctuation.
+ *           The explanations for the "Input(s)" and "Return Value(s)" can be treated like a bulleted list.
+ *           However, please write full sentences for the side effects part if there are any.
  * Input(s): param0 - variable for...
  *           param1 - pointer to...
  * Return Value(s): number of failed attemps to...
@@ -24,72 +22,73 @@ All functions in the source files must be preceded by this header:
 ```
 Use this at the beginning of all source files:
 ```
-/*
- * Meaningful Title
+/**
+ * ProjectName
  *
- * File Name:    xxx.c
  * Processor:    PIC18F46K80
  * Compiler:     Microchip C18
- * Version:      x.xx
- * Author:       First name Last Name
+ * Author:       Firstname LastName
  * Created:      Academic year
  */
 ```
 Use this at the beginning of all header files:
 ```
-/*
- * Meaningful Title
+/**
+ * ProjectName Header
  *
- * File Name:   xxx.h
  * Processor:   PIC18F46K80
  * Compiler:    Microchip C18
- * Author:      First name Last Name
+ * Author:      Firstname LastName
  * Created:     Academic year
  */
 ```
 Use the following section titles for organizing code outside the main function:
 ```
-/*
+/**
  * PIC18F46K80 Configuration Bits
  */
 
-/*
- * Global Variables
+/**
+ * Global variables
  */
 
-/*
+/**
  * Interrupts
  */
 ```
 Use the following section titles for organizing code inside the main function:
 ```
-/*
- * Variable Declarations
+/**
+ * Variable declarations
  */
 
-/*
- * Variable Initialization
+/**
+ * Variable initialization
  */
 
-/*
- * Peripheral Initialization
+/**
+ * Peripheral initialization
  */
 ```
 Use the following section titles for organizing code in the main file header:
 ```
-/*
- * Code Control
+/**
+ * Code control
  */
 
-/*
- * Magic Numbers
+/**
+ * Magic numbers
  */
 
-/*
- * Pin Definitions
+/**
+ * Pin definitions
  */
 
-/*
+/**
  * Typedefs
+ */
+
+/**
+ * Function definitions
  */
 ```
