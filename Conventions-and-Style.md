@@ -12,8 +12,9 @@ All functions in the source files must be preceded by this header:
 ```
 /**
  * This is the description of the function. Please make this full sentences with correct punctuation.
- *           The explanations for the "Input(s)" and "Return Value(s)" can be treated like a bulleted list.
- *           However, please write full sentences for the side effects part if there are any.
+ * The explanations for the "Input(s)" and "Return Value(s)" can be treated like a bulleted list. However, 
+ * please write full sentences for the side effects part if there are any.
+ *
  * Input(s): param0 - variable for...
  *           param1 - pointer to...
  * Return Value(s): number of failed attemps to...
