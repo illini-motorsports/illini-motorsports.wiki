@@ -5,6 +5,34 @@ Commit messages should be useful and descriptive so that someone else on the tea
 
 [Example](https://github.com/flytenow/icarus/commit/6091d42e9136d3b50e20f5582f72c204d1a88bea)
 
+# Whitespace and Encoding
+It is important to clean the files clean and orderly. In order to do this, we will follow a set of conventions:
+
+## Tabs
+
+### Spaces for Tabs
+Tab characters are bad, because they show up as different widths in different editors and viewers. Almost all editors (including MPLAB) have settings to insert tabs with spaces.
+
+### Tab width
+Always use `4` spaces as a tab.
+
+## Line endings
+Due to some really stupid design choices, windows uses `CR LF` (carriage return line feed) as the newline characters. Unix, and everything else, uses `LF` only. We always want our files to use unix line endings. The following shell command can be used to convert all files in your current directory from windows line endings to unix line endings:
+
+```
+$ find . -path ./.git -prune -o -type f -print0 | xargs -0 -n 1 dos2unix
+```
+
+The command assumes you are running in a git repository and ignores `.git`
+
+## Trailing whitespace
+Trailing whitespace is just the worst. Keeping trailing whitespace out of the git history is necessary. You can use the pre-commit git hook to prevent you from commiting trailing whitespace. To enable:
+
+```
+$ cd some-git-repo
+$ mv .git/hooks/pre-commit.sample .git/hooks/pre-commit
+```
+
 # Coding Conventions
 Overall use your best judgment and be consistent with your code. Usually what is taught in classes like ECE190 and ECE391 apply here as well. There's just a few things that must be consistent across the projects for future readability. That's the entire point of this. Future generations will reference this code and it's important to be well organized because it's very easy for information to be lost when there's a brand new team every four years.
 
@@ -46,7 +74,7 @@ Use this at the beginning of all header files:
 Use the following section titles for organizing code outside the main function:
 ```
 /**
- * PIC18F46K80 Configuration Bits
+ * PIC18F46K80 configuration bits
  */
 
 /**
