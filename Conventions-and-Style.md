@@ -15,7 +15,7 @@ Tab characters are bad, because they show up as different widths in different ed
 
 ```
 $ cd some-git-repo
-git ls-files | xargs -n 1 bash -c 'expand -t 4 "$0" > /tmp/e && mv /tmp/e "$0"'
+git ls-files | xargs -n 1 bash -c 'expand -t 2 "$0" > /tmp/e && mv /tmp/e "$0"'
 ```
 
 ### Tab width
