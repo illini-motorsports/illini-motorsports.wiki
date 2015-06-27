@@ -19,7 +19,7 @@ git ls-files | xargs -n 1 bash -c 'expand -t 4 "$0" > /tmp/e && mv /tmp/e "$0"'
 ```
 
 ### Tab width
-Always use `4` spaces as a tab.
+Always use `2` spaces as a tab. This keeps lines short and tidy.
 
 ## Line endings
 Due to some really stupid design choices, windows uses `CR LF` (carriage return line feed) as the newline characters. Unix, and everything else, uses `LF` only. We always want our files to use unix line endings. The following shell command can be used to convert all files in your current git repo from windows line endings to unix line endings:
