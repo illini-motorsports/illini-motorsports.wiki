@@ -78,11 +78,11 @@ Use this at the beginning of all header files:
 Use the following section titles for organizing code outside the main function:
 ```
 /**
- * PIC18F46K80 configuration bits
+ * PIC18F46K80 Configuration Bits
  */
 
 /**
- * Global variables
+ * Global Variables
  */
 
 /**
@@ -92,29 +92,29 @@ Use the following section titles for organizing code outside the main function:
 Use the following section titles for organizing code inside the main function:
 ```
 /**
- * Variable declarations
+ * Variable Declarations
  */
 
 /**
- * Variable initialization
+ * Variable Initialization
  */
 
 /**
- * Peripheral initialization
+ * Peripheral Initialization
  */
 ```
 Use the following section titles for organizing code in the main file header:
 ```
 /**
- * Code control
+ * Code Control
  */
 
 /**
- * Magic numbers
+ * Magic Numbers
  */
 
 /**
- * Pin definitions
+ * Pin Definitions
  */
 
 /**
@@ -122,6 +122,6 @@ Use the following section titles for organizing code in the main file header:
  */
 
 /**
- * Function definitions
+ * Function Definitions
  */
 ```
