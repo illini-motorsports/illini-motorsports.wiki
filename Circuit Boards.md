@@ -1,3 +1,0 @@
-### [[EAGLE Resources]]
-
-### [[EAGLE Standards]]
