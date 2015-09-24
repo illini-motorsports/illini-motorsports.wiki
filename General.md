@@ -1,7 +1,5 @@
 ### [[Configuring Motec]]
 
-### [[Harnessing Resources]]
-
 ### [[Design & Manufacturing Guidelines]]
 
 ### [[Telemetry Protocol]]
