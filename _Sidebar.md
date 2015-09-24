@@ -2,8 +2,6 @@
 
 * #### [[General]]
   * [[Configuring Motec]]
-  * [[Harnessing Resources]]
-  * [[Wiring Epoxy Process]]
   * [[Design & Manufacturing Guidelines]]
   * [[Telemetry Protocol]]
   * [[Logging Protocol]]
