@@ -15,7 +15,3 @@
   * [[Tools and Software|tools-and-software]]
   * [[Building|building]]
   * [[Conventions and Style|conventions-and-style]]
-
-* #### [[Circuit Boards]]
-  * [[EAGLE Resources]]
-  * [[EAGLE Standards]]
